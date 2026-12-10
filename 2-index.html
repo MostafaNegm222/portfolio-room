@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mostafa Negm | The Room</title>
+<meta name="description" content="Mostafa Negm, front-end developer and instructor. A workspace you can walk around: every object in the room is a project.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0b'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23ff5a1f'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/inter-tight-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#index">Skip to the list of work</a>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+<div class="tip mono" id="tip" hidden></div>
+
+<header class="top mono">
+  <a class="brand" href="#room" aria-label="Mostafa Negm, back to the room">Mostafa Negm</a>
+  <div class="acts">
+    <button id="detailsBtn" type="button" hidden>Full details</button>
+    <button id="listBtn" type="button" aria-expanded="false" aria-controls="index">Read as a list</button>
+  </div>
+</header>
+
+<nav class="dock" id="dock" aria-label="Places in the room">
+  <button type="button" data-go="overview" class="on">The room</button>
+  <button type="button" data-go="monitor">Monitor</button>
+  <button type="button" data-go="laptop">Laptop</button>
+  <button type="button" data-go="rack">Rack</button>
+  <button type="button" data-go="notebook">Notebook</button>
+  <button type="button" data-go="drawer">Drawer</button>
+  <button type="button" data-go="whiteboard">Whiteboard</button>
+  <button type="button" data-go="shelf">Shelf</button>
+  <button type="button" data-go="frame">Frame</button>
+  <button type="button" data-go="phone">Phone</button>
+</nav>
+
+<p class="hint mono" id="hint">Drag to look &middot; scroll to move &middot; click an object to open it</p>
+
+<aside class="panel" id="panel" hidden aria-labelledby="panel-title">
+  <div class="panel-in">
+    <button class="x mono" id="closePanel" type="button" aria-label="Close">&times;</button>
+    <div id="panel-body"></div>
+  </div>
+</aside>
+
+<main id="room" class="room">
+  <h1 class="sr">Mostafa Negm, the room</h1>
+</main>
+
+<section class="index" id="index" aria-labelledby="index-h">
+  <div class="index-in">
+    <h2 id="index-h">Everything in the room, as a list.</h2>
+    <p class="index-lede">Same sections, same links. This is the whole portfolio, readable without the 3D scene.</p>
+
+    <article class="card" data-station="monitor">
+      <p class="kicker mono">On the monitor</p>
+      <h3>ClassFlow</h3>
+      <img class="shot" src="shots/classflow.jpg" alt="Screenshot of the ClassFlow home page with the demo instructor's published quizzes" loading="lazy" width="760" height="367">
+      <p>A live web app with an admin dashboard, email verification for new accounts, quiz management and user management.</p>
+      <ul class="chips mono"><li>Quiz builder</li><li>Email verification</li><li>Admin dashboard</li><li>User management</li></ul>
+      <p class="links"><a href="https://classflow-app-woad.vercel.app" target="_blank" rel="noopener">Open the live app <span aria-hidden="true">&nearr;</span><span class="sr"> (new tab)</span></a></p>
+    </article>
+
+    <article class="card" data-station="laptop">
+      <p class="kicker mono">On the laptop</p>
+      <h3>Node E-Commerce API</h3>
+      <img class="shot" src="shots/node-api.jpg" alt="Screenshot of the node-project-Ecommerce repository on GitHub" loading="lazy" width="760" height="367">
+      <p>A REST API for a small store: accounts confirmed by emailed one-time codes, admin-only routes, and a product catalogue with search, filtering, sorting, pagination and image upload. Includes tests and a Dockerfile.</p>
+      <ul class="chips mono"><li>Node.js</li><li>Express</li><li>MongoDB</li><li>JWT</li><li>Docker</li><li>Jest</li></ul>
+      <p class="links"><a href="https://github.com/MostafaNegm222/node-project-Ecommerce" target="_blank" rel="noopener">Read the source <span aria-hidden="true">&nearr;</span><span class="sr"> (new tab)</span></a></p>
+    </article>
+
+    <article class="card" data-station="rack">
+      <p class="kicker mono">On the rack</p>
+      <h3>E-commerce API</h3>
+      <img class="shot" src="shots/ecommerce-api.jpg" alt="Screenshot of the E-commerce-project repository on GitHub" loading="lazy" width="760" height="367">
+      <p>The back end of an online store: accounts with email confirmation and Google sign-in, products with image upload on Cloudinary, a cart, and orders paid by cash or Stripe. Validation, rate limiting and Helmet are in the middleware.</p>
+      <ul class="chips mono"><li>Node.js</li><li>Express</li><li>MongoDB</li><li>JWT</li><li>Stripe</li><li>Cloudinary</li></ul>
+      <p class="links"><a href="https://github.com/MostafaNegm222/E-commerce-project" target="_blank" rel="noopener">Read the source <span aria-hidden="true">&nearr;</span><span class="sr"> (new tab)</span></a></p>
+    </article>
+
+    <article class="card" data-station="notebook">
+      <p class="kicker mono">In the notebook</p>
+      <h3>MERN-Blog</h3>
+      <img class="shot" src="shots/mern-blog.jpg" alt="Screenshot of the MERN-Blog repository on GitHub" loading="lazy" width="760" height="367">
+      <p>A social feed on the MERN stack. Sign up with a profile picture, post text and images, like posts, add or remove friends, visit profiles. Light and dark theme.</p>
+      <ul class="chips mono"><li>React</li><li>Redux Toolkit</li><li>Material UI</li><li>Node.js</li><li>MongoDB</li></ul>
+      <p class="links"><a href="https://github.com/MostafaNegm222/MERN-Blog" target="_blank" rel="noopener">Read the source <span aria-hidden="true">&nearr;</span><span class="sr"> (new tab)</span></a></p>
+    </article>
+
+    <article class="card" data-station="drawer">
+      <p class="kicker mono">In the drawer</p>
+      <h3>The short CV</h3>
+      <p>Pull the desk drawer and the page comes out: what I studied, where I teach, and what I build. The same page as a real one-page PDF.</p>
+      <dl class="facts mono">
+        <div><dt>Experience</dt><dd>Full Stack MEAN Instructor, NTI &middot; Sep 2025 &ndash; present<br>External Instructor, ITI &middot; Jul 2024 &ndash; present<br>Freelance AI Model Trainer, Outlier &middot; Sep 2024 &ndash; present</dd></div>
+        <div><dt>Internships</dt><dd>ITI ITP, UI/UX Development &middot; Nov 2024 &ndash; Apr 2025<br>ITI ITP, Web Development Full Stack (MEARN) &middot; Nov 2023 &ndash; Apr 2024</dd></div>
+        <div><dt>Education</dt><dd>B.Eng. Computing and Control, Suez Canal University, Ismailia &middot; Sep 2018 &ndash; Jul 2023</dd></div>
+        <div><dt>Builds</dt><dd>MongoDB, Express, Node.js, Angular, React. REST APIs with auth, payments, tests, Docker, deploys on Vercel.</dd></div>
+        <div><dt>Also built</dt><dd>Zaytona Restaurant, Nuxt 3 and Node &middot; ITI Examination System, ES6 &middot; Real-Time Chat, React and Tailwind</dd></div>
+      </dl>
+      <p class="links"><a href="cv.pdf" target="_blank" rel="noopener">Open the CV as a PDF <span aria-hidden="true">&nearr;</span><span class="sr"> (new tab)</span></a></p>
+      <p class="links" style="margin-top:18px"><a class="mail" href="mailto:mostafanegm0002@gmail.com">mostafanegm0002@gmail.com</a></p>
+    </article>
+
+    <article class="card" data-station="whiteboard">
+      <p class="kicker mono">On the whiteboard</p>
+      <h3>Negm Courses</h3>
+      <img class="shot" src="shots/negm-courses.jpg" alt="Screenshot of the Negm Courses YouTube channel" loading="lazy" width="760" height="367">
+      <p>My YouTube channel: full Arabic courses on Node.js and Angular, built around real projects like these. I also teach MEAN at NTI and front-end at ITI.</p>
+      <ul class="chips mono"><li>Node.js</li><li>Angular</li><li>YouTube</li></ul>
+      <p class="links"><a href="https://www.youtube.com/@negm-courses" target="_blank" rel="noopener">Watch Negm Courses <span aria-hidden="true">&nearr;</span><span class="sr"> (new tab)</span></a></p>
+    </article>
+
+    <article class="card" data-station="shelf">
+      <p class="kicker mono">On the shelf</p>
+      <h3>The stack I build with</h3>
+      <p>MongoDB with Mongoose for the data, Express and Node.js for the API, Angular and React for the client. Cloudinary for images, Stripe for card payments, Jest for tests, Docker, Git and GitHub, Vercel for deploys. From the design side: Figma, Tailwind CSS and SASS.</p>
+      <ul class="chips mono"><li>MongoDB</li><li>Express</li><li>Angular</li><li>Node.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>SASS</li><li>Figma</li><li>Jest</li><li>Docker</li><li>Stripe</li></ul>
+    </article>
+
+    <article class="card" data-station="frame">
+      <p class="kicker mono">In the frame</p>
+      <h3>About</h3>
+      <img class="shot shot-portrait" src="portrait.webp" alt="Portrait of Mostafa Negm" loading="lazy" width="640" height="640">
+      <p>I&rsquo;m Mostafa Negm, a front-end developer and instructor in Ismailia, Egypt. I build every layer a request passes through: the React and Angular client, the Node and Express API, the MongoDB data. I teach the same stack at NTI and ITI, and in Arabic on YouTube.</p>
+      <dl class="facts mono">
+        <div><dt>Education</dt><dd>B.Eng. Computing and Control, Suez Canal University, Ismailia &middot; Sep 2018 &ndash; Jul 2023</dd></div>
+        <div><dt>Teaching</dt><dd>Full Stack MEAN Instructor at NTI &middot; External Instructor at ITI</dd></div>
+        <div><dt>Stack</dt><dd>React, Angular, TypeScript, Node.js, Express, MongoDB</dd></div>
+      </dl>
+    </article>
+
+    <article class="card" data-station="phone">
+      <p class="kicker mono">On the desk</p>
+      <h3>Contact</h3>
+      <p>Send your own request.</p>
+      <p class="links"><a class="mail" href="mailto:mostafanegm0002@gmail.com">mostafanegm0002@gmail.com</a></p>
+      <p class="links"><a href="tel:+201152184250">+20 115 218 4250</a></p>
+      <p class="mono" style="opacity:.72;margin:14px 0 0">Ismailia, Egypt</p>
+      <ul class="links mono social">
+        <li><a href="https://www.linkedin.com/in/mostafa-negm-b33246204/" target="_blank" rel="noopener">LinkedIn<span class="sr"> (new tab)</span></a></li>
+        <li><a href="https://github.com/MostafaNegm222" target="_blank" rel="noopener">GitHub<span class="sr"> (new tab)</span></a></li>
+        <li><a href="https://www.youtube.com/@negm-courses" target="_blank" rel="noopener">YouTube<span class="sr"> (new tab)</span></a></li>
+      </ul>
+    </article>
+
+    <p class="foot mono">&copy; 2026 Mostafa Negm</p>
+  </div>
+</section>
+
+<noscript>
+  <p class="nogl mono">The room needs JavaScript. Everything in it is listed above, with the same links.</p>
+</noscript>
+
+<script src="app.js" type="module"></script>
+</body>
+</html>

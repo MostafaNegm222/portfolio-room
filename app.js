@@ -4696,7 +4696,7 @@ function vg() {
       {
         spin: !1,
         keepVisible: !0,
-        link: "mailto:mostafanegm0002@gmail.com",
+        link: "mailto:mostafanegmnti@gmail.com",
         hint: "Click the phone: send an email",
       },
     ));
@@ -5243,7 +5243,7 @@ function yg(i) {
       e.fillRect(20, 24, 6, 6),
       (e.fillStyle = "#e8e4dc"),
       (e.font = "bold 26px sans-serif"),
-      e.fillText("mostafanegm0002", 38, 76),
+      e.fillText("mostafanegmnti", 38, 76),
       (e.fillStyle = "#5d6470"),
       (e.font = "16px sans-serif"),
       e.fillText("@gmail.com", 38, 104),
@@ -5473,7 +5473,7 @@ function bg(i) {
     e.fillText("EMAIL", 54, 334),
     (e.fillStyle = "#f2f0ea"),
     (e.font = "500 25px " + Oe),
-    e.fillText("mostafanegm0002@gmail.com", 54, 372));
+    e.fillText("mostafanegmnti@gmail.com", 54, 372));
   let s = (n.links || [])
     .filter((r) => r.href && r.href.indexOf("mailto:") !== 0)
     .slice(0, 3);
@@ -5625,7 +5625,7 @@ function Tg() {
   e.font = "500 48px " + nn;
   e.fillText("Front-End Developer and instructor", M, 222);
   e.font = "500 40px " + nn;
-  e.fillText("mostafanegm0002@gmail.com", M, 285);
+  e.fillText("mostafanegmnti@gmail.com", M, 285);
   e.fillStyle = fn;
   e.fillRect(M, 318, 880, 6);
   let h = (txt, y) => {

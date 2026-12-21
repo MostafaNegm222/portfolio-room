@@ -3956,17 +3956,17 @@ var $i = {
     laptop: {
       pos: [1.38, 1.34, 0.05],
       look: [1.22, 0.95, -1.9],
-      label: "Laptop \xB7 Node E-Commerce API",
+      label: "Laptop \xB7 E-Commerce Store",
     },
     rack: {
       pos: [-0.8, 1.34, -0.35],
       look: [-2.9, 1.02, -0.9],
-      label: "Rack \xB7 E-commerce API",
+      label: "Rack \xB7 Gramophone",
     },
     notebook: {
       pos: [-0.86, 1.3, 0.02],
       look: [-0.9, 0.85, -1.95],
-      label: "Notebook \xB7 MERN-Blog",
+      label: "Notebook \xB7 Real-Time Chat",
     },
     drawer: {
       pos: [-0.62, 1.44, 0.28],
@@ -5658,9 +5658,9 @@ function Tg() {
   h("SELECTED WORK", 1010);
   [
     "ClassFlow \xB7 live quiz app",
-    "Node E-Commerce API \xB7 REST API",
-    "E-commerce API \xB7 Stripe, Cloudinary",
-    "MERN-Blog \xB7 full stack social feed",
+    "E-Commerce Store \xB7 Angular + Express",
+    "Gramophone \xB7 Angular 22 + three.js",
+    "Real-Time Chat \xB7 Angular + Socket.io",
   ].forEach((r, i) => {
     let y = 1070 + i * 90;
     L1(r, y, 42);

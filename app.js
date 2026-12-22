@@ -4953,7 +4953,8 @@ function vg() {
       if (Ki.hidden) Zc(st);
       else {
         let q = Qt[st];
-        q && q.p > 0.55 && q.link && th(q.link);
+        if (st === "whiteboard") th("https://www.youtube.com/@negm-courses");
+        else q && q.p > 0.55 && q.link && th(q.link);
       }
       return;
     }
